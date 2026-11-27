@@ -22,21 +22,39 @@ header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);backdro
 .nav-links a:hover{color:var(--blue)}
 .btn{background:linear-gradient(90deg,var(--blue),var(--purple));color:#fff;padding:10px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(124,58,237,.3)}
 @media(max-width:760px){.nav-links{display:none}}
-.hero{background:radial-gradient(1000px 500px at 15% 0%,rgba(6,182,212,.35),transparent),radial-gradient(900px 500px at 90% 20%,rgba(124,58,237,.4),transparent),linear-gradient(135deg,#1e40af 0%,#2563eb 35%,#7c3aed 100%);color:#fff;text-align:center;padding:58px 20px 70px;position:relative;overflow:hidden}
+
+/* HERO - LEFT + RIGHT SIDEBAR */
+.hero{background:radial-gradient(1000px 500px at 15% 0%,rgba(6,182,212,.35),transparent),radial-gradient(900px 500px at 90% 20%,rgba(124,58,237,.4),transparent),linear-gradient(135deg,#1e40af 0%,#2563eb 35%,#7c3aed 100%);color:#fff;padding:42px 0 58px;position:relative;overflow:hidden}
+.hero-flex{display:flex;gap:28px;align-items:center}
+.hero-left{flex:1;min-width:0;text-align:left}
+.hero-right{width:330px;flex-shrink:0}
 .hero-badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;backdrop-filter:blur(10px)}
-.hero h1{font-size:48px;line-height:1.05;margin:18px 0 12px;letter-spacing:-1px}
-.hero h1 span{background:linear-gradient(90deg,#67e8f9,#c4b5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{opacity:.92;max-width:650px;margin:0 auto 24px;font-size:17px}
-.search-box{max-width:620px;margin:0 auto;position:relative;z-index:3}
-.search-box input{width:100%;padding:17px 22px 17px 52px;border-radius:999px;border:none;outline:none;font-size:15px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
-.search-box:before{content:"🔍";position:absolute;left:20px;top:15px;font-size:18px}
-.tags{margin-top:16px;font-size:13px;opacity:.9}
-.tags b{background:rgba(255,255,255,.2);padding:5px 11px;border-radius:999px;margin:0 3px;cursor:pointer}
-.float{position:absolute;font-size:28px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(10px);animation:float 4s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
-.f1{left:8%;top:22%}.f2{right:9%;top:18%;animation-delay:.7s}.f3{left:14%;bottom:14%;animation-delay:1.1s}.f4{right:13%;bottom:16%;animation-delay:1.4s}
-@media(max-width:760px){.hero h1{font-size:32px}.float{display:none}}
-.stats{display:flex;gap:14px;justify-content:center;margin:-28px auto 0;position:relative;z-index:5;flex-wrap:wrap;padding:0 20px}
+.hero-left h1{font-size:46px;line-height:1.05;margin:16px 0 12px;letter-spacing:-1px}
+.hero-left h1 span{background:linear-gradient(90deg,#67e8f9,#c4b5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-left>p{opacity:.92;max-width:560px;font-size:16px;margin-bottom:20px}
+.search-box{max-width:580px;position:relative;z-index:3}
+.search-box input{width:100%;padding:16px 22px 16px 52px;border-radius:999px;border:none;outline:none;font-size:15px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.search-box:before{content:"🔍";position:absolute;left:20px;top:14px;font-size:18px}
+.tags{margin-top:14px;font-size:13px;opacity:.9}
+.tags b{background:rgba(255,255,255,.2);padding:5px 11px;border-radius:999px;margin:0 3px;cursor:pointer;display:inline-block}
+.float{position:absolute;font-size:22px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(10px);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+.f1{left:2%;top:18%}.f2{left:42%;bottom:12%;animation-delay:.7s}
+
+/* RIGHT SIDEBAR IN HERO - TOP RIGHT */
+.sidebar-box{background:#fff;color:#0f172a;border-radius:22px;padding:18px;box-shadow:0 25px 50px rgba(0,0,0,.3);position:relative;overflow:hidden}
+.sidebar-box:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#06b6d4,#2563eb,#7c3aed)}
+.sidebar-box h3{font-size:18px;color:#1e40af}
+.sidebar-box>p{font-size:12.5px;color:#64748b;margin-bottom:13px}
+.side-card{display:block;background:#f8faff;border:1px solid #e2e8f0;border-radius:14px;padding:12px 13px;margin-bottom:9px;transition:.2s}
+.side-card:last-child{margin-bottom:0}
+.side-card:hover{transform:translateX(-5px);border-color:#2563eb;background:#eff6ff;box-shadow:0 8px 20px rgba(37,99,235,.15)}
+.side-card b{font-size:14.5px;display:block;line-height:1.3;color:#0f172a}
+.side-card span{font-size:12px;color:#64748b;display:block;margin-top:2px}
+.side-card em{font-style:normal;font-size:11px;font-weight:800;color:#2563eb}
+@media(max-width:900px){.hero-flex{flex-direction:column;text-align:center}.hero-left{text-align:center}.hero-left>p{margin:0 auto 20px}.hero-right{width:100%;max-width:420px}.hero-left h1{font-size:32px}.float{display:none}.hero{padding:32px 0 48px}}
+
+.stats{display:flex;gap:14px;justify-content:center;margin:-24px auto 0;position:relative;z-index:5;flex-wrap:wrap;padding:0 20px}
 .stat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 22px;box-shadow:0 12px 30px rgba(0,0,0,.08);text-align:center;min-width:150px}
 .stat b{font-size:20px}.stat span{display:block;font-size:12px;color:var(--muted);font-weight:600}
 .section{max-width:1180px;margin:0 auto;padding:42px 20px 10px}
@@ -61,24 +79,6 @@ header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);backdro
 .reveal{opacity:0;transform:translateY(28px);transition:.6s}
 .reveal.show{opacity:1;transform:none}
 .empty{display:none;text-align:center;padding:40px;color:var(--muted)}
-/* RIGHT SIDEBAR LAYOUT - NEW */
-.main-layout{display:flex;gap:18px;align-items:flex-start}
-.main-tools{flex:1;min-width:0}
-.right-sidebar{width:300px;position:sticky;top:82px;flex-shrink:0}
-.sidebar-box{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;border-radius:22px;padding:18px;box-shadow:0 18px 40px rgba(124,58,237,.35);position:relative;overflow:hidden}
-.sidebar-box:after{content:"✦";position:absolute;right:14px;top:10px;font-size:28px;opacity:.3}
-.sidebar-box h3{font-size:18px;margin-bottom:4px}
-.sidebar-box>p{font-size:12.5px;opacity:.88;margin-bottom:14px}
-.side-card{display:block;background:#fff;color:#0f172a;border-radius:14px;padding:13px 14px;margin-bottom:10px;transition:.2s;border:1px solid transparent}
-.side-card:last-child{margin-bottom:0}
-.side-card:hover{transform:translateX(-5px);border-color:#c7d2fe;box-shadow:0 8px 20px rgba(0,0,0,.15)}
-.side-card b{font-size:14.5px;display:block;line-height:1.3}
-.side-card span{font-size:12px;color:#64748b;display:block;margin-top:2px}
-.side-card em{font-style:normal;font-size:11px;font-weight:800;color:#2563eb}
-.sidebar-note{background:#fff;border:1px solid var(--border);border-radius:18px;padding:16px;margin-top:14px}
-.sidebar-note b{font-size:14px;display:block}
-.sidebar-note span{font-size:12px;color:var(--muted)}
-@media(max-width:900px){.main-layout{flex-direction:column}.right-sidebar{width:100%;position:static}}
 footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;border-top:1px solid var(--border);background:#fff;margin-top:20px}
 </style>
 </head>
@@ -91,12 +91,27 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;border-t
 </div></header>
 
 <section class="hero">
-<div class="float f1">🧮</div><div class="float f2">🖼️</div><div class="float f3">📄</div><div class="float f4">🔐</div>
-<div class="hero-badge">✦ 42 Free Tools • No Sign-up • Works Worldwide</div>
-<h1>Your All-in-One Suite of<br><span>Free Online Tools</span></h1>
-<p>Fast, free and accurate tools for everyone, worldwide. Tax, Finance, PDF, Image Editing, CVs and everyday productivity.</p>
-<div class="search-box"><input id="searchInput" type="text" placeholder="Search tools... e.g. Income Tax, Zakat, PDF, CV, QR" onkeyup="filterTools()"></div>
-<div class="tags">Popular: <b onclick="quick('Income Tax')">Income Tax</b> <b onclick="quick('Zakat')">Zakat</b> <b onclick="quick('PDF')">PDF Tools</b> <b onclick="quick('Image')">Image Tools</b> <b onclick="quick('CV')">CV Maker</b></div>
+<div class="float f1">🧮</div><div class="float f2">📄</div>
+<div class="container hero-flex">
+  <div class="hero-left">
+    <div class="hero-badge">✦ 42 Free Tools • No Sign-up • Works Worldwide</div>
+    <h1>Your All-in-One Suite of<br><span>Free Online Tools</span></h1>
+    <p>Fast, free and accurate tools for everyone, worldwide. Tax, Finance, PDF, Image Editing, CVs and everyday productivity.</p>
+    <div class="search-box"><input id="searchInput" type="text" placeholder="Search tools... e.g. Income Tax, Zakat, PDF, CV, QR" onkeyup="filterTools()"></div>
+    <div class="tags">Popular: <b onclick="quick('Income Tax')">Income Tax</b> <b onclick="quick('Zakat')">Zakat</b> <b onclick="quick('PDF')">PDF Tools</b> <b onclick="quick('Image')">Image Tools</b> <b onclick="quick('CV')">CV Maker</b></div>
+  </div>
+
+  <aside class="hero-right">
+    <div class="sidebar-box">
+      <h3>✦ Special Hubs</h3>
+      <p>Cards & Letters - Most Loved Tools</p>
+      <a href="cards/" class="side-card"><b>💌 Cards Maker</b><span>Custom greeting & invitation cards</span><em>Open →</em></a>
+      <a href="wedding-cards/" class="side-card"><b>💍 Wedding Cards Maker</b><span>Digital wedding invitations</span><em>Open →</em></a>
+      <a href="chitthi/" class="side-card"><b>✉️ Letter & Job Applications</b><span>Formal letters in English & Urdu</span><em>Open →</em></a>
+      <a href="rishta-bio/" class="side-card"><b>👤 Bio Maker</b><span>Make profile beautifully</span><em>Open →</em></a>
+    </div>
+  </aside>
+</div>
 </section>
 
 <div class="stats">
@@ -112,7 +127,6 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;border-t
 <div class="cat" onclick="setCat('tax')"><div>🧮</div><b>Tax & Finance</b><span>13 Tools</span></div>
 <div class="cat" onclick="setCat('pdf')"><div>🖼️</div><b>Image & PDF</b><span>10 Tools</span></div>
 <div class="cat" onclick="setCat('gen')"><div>✍️</div><b>Generators & Text</b><span>13 Tools</span></div>
-<div class="cat" onclick="setCat('hub')"><div>💌</div><b>Cards & Hubs</b><span>4 Tools</span></div>
 <div class="cat" onclick="setCat('calc')"><div>📐</div><b>Calculators</b><span>2 Tools</span></div>
 <div class="cat" onclick="setCat('all')"><div>🌍</div><b>View All</b><span>42 Tools</span></div>
 </div>
@@ -128,109 +142,76 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;border-t
 <button class="pill" data-filter="calc" onclick="setCat('calc',this)">Calculators</button>
 <span class="count" id="showingText">Showing 42 / 42 Tools</span>
 </div>
-
-<div class="main-layout">
-  <div class="main-tools">
-    <div class="grid" id="toolsGrid"></div>
-    <div class="empty" id="emptyMsg"><h3>No tool found</h3><p>Try another keyword like Tax, PDF, Image, CV</p></div>
-  </div>
-
-  <aside class="right-sidebar">
-    <div class="sidebar-box">
-      <h3>✦ Special Hubs</h3>
-      <p>Cards & Letters - Most Loved Tools</p>
-      <a href="cards/" class="side-card"><b>💌 Cards Maker</b><span>Custom greeting & invitation cards</span><em>Open →</em></a>
-      <a href="wedding-cards/" class="side-card"><b>💍 Wedding Cards Maker</b><span>Digital wedding invitations</span><em>Open →</em></a>
-      <a href="chitthi/" class="side-card"><b>✉️ Letter & Job Applications</b><span>Formal letters in English & Urdu</span><em>Open →</em></a>
-      <a href="rishta-bio/" class="side-card"><b>👤 Bio Maker</b><span>Make profile beautifully</span><em>Open →</em></a>
-    </div>
-    <div class="sidebar-note"><b>💡 Tip</b><span>Ye 4 tools sab se zyada use hote hain. Inko right side pe pin kar diya hai taake hamesha nazar aayen.</span></div>
-  </aside>
-</div>
+<div class="grid" id="toolsGrid"></div>
+<div class="empty" id="emptyMsg"><h3>No tool found</h3><p>Try another keyword like Tax, PDF, Image, CV</p></div>
 </div>
 
 <footer>© 2026 PakTools - Smart Online Tools & Calculators | All Tools Free For Everyone Worldwide • <a href="about.html">About</a> • <a href="contact.html">Contact</a> • <a href="privacy-policy.html">Privacy</a></footer>
 
 <script>
 const tools=[
-["Income Tax Calculator","Calculate salary tax with latest slabs.","income-tax-calculator.html","tax","💰","Tax & Finance","b1"],
-["Vehicle Tax Calculator","Calculate vehicle token & annual tax.","token-tax-calculator.html","tax","🚗","Tax & Finance","b1"],
-["Zakat Calculator","Zakat on cash, gold, silver & property.","zakat-calculator.html","tax","🕌","Tax & Finance","b1"],
-["Inheritance Calculator","Fair inheritance distribution calculator.","wirasat-calculator.html","tax","⚖️","Tax & Finance","b1"],
-["Salary Calculator","Net salary after tax & deductions.","salary-calculator.html","tax","💼","Tax & Finance","b1"],
-["Car Loan Calculator","Monthly installment & markup calculator.","car-loan-calculator.html","tax","🚙","Tax & Finance","b1"],
-["GST / VAT Calculator","Add / remove GST / VAT easily.","gst-calculator.html","tax","🧾","Tax & Finance","b1"],
-["Property Tax Calculator","Calculate property & transfer tax.","property-tax-calculator.html","tax","🏠","Tax & Finance","b1"],
-["Electricity Bill Calculator","Estimate your electricity bill.","electricity-bill-calculator.html","tax","⚡","Tax & Finance","b1"],
-["Solar ROI Calculator","Solar saving & payback time.","solar-roi-calculator.html","tax","☀️","Tax & Finance","b1"],
-["Currency Converter","USD, EUR, GBP & more live rates.","currency-converter.html","tax","💵","Tax & Finance","b1"],
-["Percentage Calculator","Quick percentage calculations.","percentage-calculator.html","tax","%","Tax & Finance","b1"],
-["Unit Converter","Length, weight, temp & more.","unit-converter.html","tax","🔄","Tax & Finance","b1"],
-["Age Calculator","Calculate exact age in seconds.","age-calculator.html","calc","🎂","Calculator","b4"],
-["BMI Calculator","Check your BMI & healthy range.","bmi-calculator.html","calc","⚖️","Calculator","b4"],
-["Background Remover","Remove photo background in 1 click.","background-remover.html","pdf","✨","Image & PDF","b3"],
-["Image Compressor","Compress image without quality loss.","image-compressor.html","pdf","🗜️","Image & PDF","b3"],
-["Image Resizer","Resize with presets for jobs / social.","image-resizer.html","pdf","📐","Image & PDF","b3"],
-["JPG to PNG","Convert JPG to PNG instantly.","jpg-to-png.html","pdf","🖼️","Image & PDF","b3"],
-["Image to PDF Pro","Images to PDF in one file.","image-to-pdf-pro.html","pdf","📚","Image & PDF","b3"],
-["PDF Merge Tool","Merge multiple PDFs into one.","pdf-merge-tool.html","pdf","📑","Image & PDF","b3"],
-["PDF to JPG","Convert PDF pages to images.","pdf-to-jpg.html","pdf","📄","Image & PDF","b3"],
-["Image to Text (OCR)","Extract text from any image.","image-to-text.html","pdf","🔤","Image & PDF","b3"],
-["Object Remover","Remove unwanted object from photo.","object-remover.html","pdf","🧹","Image & PDF","b3"],
-["Image Upscaler","Enhance low quality photo to HD.","upscaler.html","pdf","⬆️","Image & PDF","b3"],
-["CV Maker","Professional CV in minutes.","cv-maker.html","gen","📄","Generators","b2"],
-["QR Code Generator","Free QR for link, text, WhatsApp.","qr-code-generator.html","gen","🔳","Generators","b2"],
-["QR Generator Pro","QR with Logo & colors.","qr-generator-pro.html","gen","✦","Generators","b2"],
-["Password Generator","Strong secure passwords.","password-generator.html","gen","🔐","Generators","b2"],
-["Fancy Text Generator","Stylish fonts for social media.","fancy-text-generator.html","gen","🔤","Generators","b2"],
-["Word Counter","Words, chars & reading time.","word-counter.html","gen","🔢","Generators","b2"],
-["Paraphraser Tool","Rewrite text uniquely.","paraphraser-tool.html","gen","📝","Generators","b2"],
-["Text to Speech","Natural voice in multiple languages.","text-to-speech.html","gen","🔊","Generators","b2"],
-["YouTube Tags Extractor","Get tags from any video.","youtube-tags.html","gen","🏷️","Generators","b2"],
-["YouTube Thumbnail Downloader","Download HD thumbnail.","youtube-thumbnail-downloader.html","gen","🖼️","Generators","b2"],
-["TikTok Downloader","Download TikTok without watermark.","tiktok-downloader.html","gen","🎵","Generators","b2"],
-["Color Palette Generator","Beautiful color combos.","color-palette-generator.html","gen","🎨","Generators","b2"],
-["AI Bio Generator","Instagram / CV bio in seconds.","ai-bio-generator.html","gen","💫","Generators","b2"]
+["Income Tax Calculator","Calculate salary tax with latest slabs.","income-tax-calculator.html","tax","Tax & Finance","b1"],
+["Vehicle Tax Calculator","Calculate vehicle token & annual tax.","token-tax-calculator.html","tax","Tax & Finance","b1"],
+["Zakat Calculator","Zakat on cash, gold, silver & property.","zakat-calculator.html","tax","Tax & Finance","b1"],
+["Inheritance Calculator","Fair inheritance distribution calculator.","wirasat-calculator.html","tax","Tax & Finance","b1"],
+["Salary Calculator","Net salary after tax & deductions.","salary-calculator.html","tax","Tax & Finance","b1"],
+["Car Loan Calculator","Monthly installment & markup calculator.","car-loan-calculator.html","tax","Tax & Finance","b1"],
+["GST / VAT Calculator","Add / remove GST / VAT easily.","gst-calculator.html","tax","Tax & Finance","b1"],
+["Property Tax Calculator","Calculate property & transfer tax.","property-tax-calculator.html","tax","Tax & Finance","b1"],
+["Electricity Bill Calculator","Estimate your electricity bill.","electricity-bill-calculator.html","tax","Tax & Finance","b1"],
+["Solar ROI Calculator","Solar saving & payback time.","solar-roi-calculator.html","tax","Tax & Finance","b1"],
+["Currency Converter","USD, EUR, GBP & more live rates.","currency-converter.html","tax","Tax & Finance","b1"],
+["Percentage Calculator","Quick percentage calculations.","percentage-calculator.html","tax","Tax & Finance","b1"],
+["Unit Converter","Length, weight, temp & more.","unit-converter.html","tax","Tax & Finance","b1"],
+["Age Calculator","Calculate exact age in seconds.","age-calculator.html","calc","Calculator","b4"],
+["BMI Calculator","Check your BMI & healthy range.","bmi-calculator.html","calc","Calculator","b4"],
+["Background Remover","Remove photo background in 1 click.","background-remover.html","pdf","Image & PDF","b3"],
+["Image Compressor","Compress image without quality loss.","image-compressor.html","pdf","Image & PDF","b3"],
+["Image Resizer","Resize with presets for jobs / social.","image-resizer.html","pdf","Image & PDF","b3"],
+["JPG to PNG","Convert JPG to PNG instantly.","jpg-to-png.html","pdf","Image & PDF","b3"],
+["Image to PDF Pro","Images to PDF in one file.","image-to-pdf-pro.html","pdf","Image & PDF","b3"],
+["PDF Merge Tool","Merge multiple PDFs into one.","pdf-merge-tool.html","pdf","Image & PDF","b3"],
+["PDF to JPG","Convert PDF pages to images.","pdf-to-jpg.html","pdf","Image & PDF","b3"],
+["Image to Text (OCR)","Extract text from any image.","image-to-text.html","pdf","Image & PDF","b3"],
+["Object Remover","Remove unwanted object from photo.","object-remover.html","pdf","Image & PDF","b3"],
+["Image Upscaler","Enhance low quality photo to HD.","upscaler.html","pdf","Image & PDF","b3"],
+["CV Maker","Professional CV in minutes.","cv-maker.html","gen","Generators","b2"],
+["QR Code Generator","Free QR for link, text, WhatsApp.","qr-code-generator.html","gen","Generators","b2"],
+["QR Generator Pro","QR with Logo & colors.","qr-generator-pro.html","gen","Generators","b2"],
+["Password Generator","Strong secure passwords.","password-generator.html","gen","Generators","b2"],
+["Fancy Text Generator","Stylish fonts for social media.","fancy-text-generator.html","gen","Generators","b2"],
+["Word Counter","Words, chars & reading time.","word-counter.html","gen","Generators","b2"],
+["Paraphraser Tool","Rewrite text uniquely.","paraphraser-tool.html","gen","Generators","b2"],
+["Text to Speech","Natural voice in multiple languages.","text-to-speech.html","gen","Generators","b2"],
+["YouTube Tags Extractor","Get tags from any video.","youtube-tags.html","gen","Generators","b2"],
+["YouTube Thumbnail Downloader","Download HD thumbnail.","youtube-thumbnail-downloader.html","gen","Generators","b2"],
+["TikTok Downloader","Download TikTok without watermark.","tiktok-downloader.html","gen","Generators","b2"],
+["Color Palette Generator","Beautiful color combos.","color-palette-generator.html","gen","Generators","b2"],
+["AI Bio Generator","Instagram / CV bio in seconds.","ai-bio-generator.html","gen","Generators","b2"]
 ];
 let curCat='all';
 const grid=document.getElementById('toolsGrid');
 function render(){
   let q=document.getElementById('searchInput').value.toLowerCase().trim();
-  // Search in sidebar hubs too
-  if(q){
-    document.querySelectorAll('.side-card').forEach(c=>{
-      c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none';
-    });
-  } else {
-    document.querySelectorAll('.side-card').forEach(c=>c.style.display='block');
-  }
+  if(q){ document.querySelectorAll('.side-card').forEach(c=>{ c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none'; }); }
+  else { document.querySelectorAll('.side-card').forEach(c=>c.style.display='block'); }
   grid.innerHTML=''; let shown=0;
   tools.forEach(t=>{
     let match=(curCat==='all'||t[3]===curCat) && (t[0].toLowerCase().includes(q)||t[1].toLowerCase().includes(q));
     if(!match) return; shown++;
     let a=document.createElement('a'); a.className='card'; a.href=t[2];
-    a.innerHTML=`<span class="badge ${t[6]}">${t[5]}</span><div class="icon"></div><h3>${t[0]}</h3><p>${t[1]}</p><div class="go">Open Tool →</div>`;
+    a.innerHTML=`<span class="badge ${t[5]}">${t[4]}</span><div class="icon"></div><h3>${t[0]}</h3><p>${t[1]}</p><div class="go">Open Tool →</div>`;
     a.querySelector('.icon').textContent=t[3]==='tax'?'🧮':t[3]==='pdf'?'🖼️':t[3]==='gen'?'✍️':'📐';
     grid.appendChild(a);
   });
-  // Total = main shown + 4 sidebar hubs (when not filtering by category that hides them)
-  let totalShown = (curCat==='all' || curCat==='hub') ? shown + 4 : shown;
-  if(q) totalShown = shown + document.querySelectorAll('.side-card[style*="block"], .side-card:not([style])').length;
-  document.getElementById('showingText').innerText=`Showing ${totalShown} / 42 Tools`;
-  document.getElementById('emptyMsg').style.display=(shown===0 && totalShown===0)?'block':'none';
+  let sideVisible = [...document.querySelectorAll('.side-card')].filter(c=>c.style.display!=='none').length;
+  document.getElementById('showingText').innerText=`Showing ${shown + sideVisible} / 42 Tools`;
+  document.getElementById('emptyMsg').style.display=(shown===0 && sideVisible===0)?'block':'none';
   addTilt(); observe();
 }
 function filterTools(){render()}
 function quick(txt){document.getElementById('searchInput').value=txt;render();window.scrollTo({top:document.querySelector('.filter-bar').offsetTop-80,behavior:'smooth'})}
-function setCat(c,el){
-  curCat=c;
-  document.querySelectorAll('.pill').forEach(p=>p.classList.remove('active'));
-  if(el) el.classList.add('active');
-  else{ document.querySelector(`[data-filter="${c}"]`)?.classList.add('active'); }
-  // Hub category clicked -> scroll to sidebar
-  if(c==='hub'){ document.querySelector('.right-sidebar').scrollIntoView({behavior:'smooth',block:'center'}); render(); return; }
-  render();
-}
+function setCat(c,el){curCat=c;document.querySelectorAll('.pill').forEach(p=>p.classList.remove('active'));if(el)el.classList.add('active');else{document.querySelector(`[data-filter="${c}"]`)?.classList.add('active')}render()}
 function addTilt(){document.querySelectorAll('.card').forEach(card=>{card.onmousemove=e=>{let r=card.getBoundingClientRect();let x=(e.clientX-r.left)/r.width-.5;let y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-5px)`};card.onmouseleave=()=>card.style.transform='';})}
 function observe(){let o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>o.observe(el))}
 render(); observe();
